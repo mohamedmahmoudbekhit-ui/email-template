@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Confirmation — PICTURA</title>
+</head>
+<body style="margin:0;padding:0;background:#F0EBE3;font-family:'Georgia',serif;">
+
+<table width="100%" cellpadding="0" cellspacing="0" style="background:#F0EBE3;padding:40px 0;">
+  <tr><td align="center">
+    <table width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#FDFCF9;border:1px solid #DDD5C8;">
+
+      <!-- Header -->
+      <tr>
+        <td style="background:#1A1714;padding:36px 48px;text-align:center;">
+          <p style="margin:0 0 4px;font-family:'Georgia',serif;font-size:22px;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:#FDFCF9;">PICTURA</p>
+          <p style="margin:0;font-size:11px;font-weight:400;letter-spacing:.28em;text-transform:uppercase;color:#B8865A;font-family:Arial,sans-serif;">Design Your Own Fashion Story</p>
+        </td>
+      </tr>
+
+      <!-- Accent line -->
+      <tr><td style="height:3px;background:#B8865A;"></td></tr>
+
+      <!-- Greeting -->
+      <tr>
+        <td style="padding:44px 48px 0;">
+          <p style="margin:0 0 6px;font-size:11px;font-weight:400;letter-spacing:.28em;text-transform:uppercase;color:#B8865A;font-family:Arial,sans-serif;">Order Confirmed ✨</p>
+          <h1 style="margin:0 0 16px;font-family:'Georgia',serif;font-size:30px;font-weight:400;color:#1A1714;line-height:1.2;">Hi {{CustomerName}},</h1>
+          <p style="margin:0;font-size:15px;font-weight:400;color:#1A1714;line-height:1.75;font-family:Arial,sans-serif;">Thank you for your order with us. We've received it and our team is getting to work on your custom piece.</p>
+        </td>
+      </tr>
+
+      <!-- Divider -->
+      <tr><td style="padding:28px 48px 0;"><div style="height:1px;background:#DDD5C8;"></div></td></tr>
+
+      <!-- Order details -->
+      <tr>
+        <td style="padding:24px 48px 0;">
+          <p style="margin:0 0 16px;font-size:10px;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:#8A7968;font-family:Arial,sans-serif;">Order Details</p>
+          <table width="100%" cellpadding="0" cellspacing="0">
+            <tr>
+              <td style="padding:6px 0;font-size:13.5px;color:#8A7968;font-family:Arial,sans-serif;">Order ID</td>
+              <td style="padding:6px 0;font-size:13.5px;color:#1A1714;font-weight:600;text-align:right;font-family:Arial,sans-serif;">{{OrderID}}</td>
+            </tr>
+            <tr>
+              <td style="padding:6px 0;font-size:13.5px;color:#8A7968;font-family:Arial,sans-serif;border-top:1px solid #EDE5D8;">Order Date</td>
+              <td style="padding:6px 0;font-size:13.5px;color:#1A1714;text-align:right;font-family:Arial,sans-serif;border-top:1px solid #EDE5D8;">{{OrderDate}}</td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <!-- Items -->
+      <tr>
+        <td style="padding:24px 48px 0;">
+          <p style="margin:0 0 12px;font-size:10px;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:#8A7968;font-family:Arial,sans-serif;">Items</p>
+          <!-- {{#each Items}} -->
+          <table width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:8px;">
+            <tr>
+              <td style="padding:12px 14px;background:#F5F0E8;border-left:3px solid #B8865A;">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                  <tr>
+                    <td style="font-size:14px;color:#1A1714;font-family:Arial,sans-serif;">{{ProductName}} <span style="color:#8A7968;">× {{Quantity}}</span></td>
+                    <td style="font-size:14px;color:#1A1714;font-weight:600;text-align:right;font-family:Arial,sans-serif;">{{Price}}</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+          <!-- {{/each}} -->
+        </td>
+      </tr>
+
+      <!-- Total -->
+      <tr>
+        <td style="padding:16px 48px 0;">
+          <table width="100%" cellpadding="0" cellspacing="0" style="border-top:2px solid #1A1714;padding-top:14px;">
+            <tr>
+              <td style="padding-top:14px;font-size:13px;color:#8A7968;font-family:Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;">Total</td>
+              <td style="padding-top:14px;font-family:'Georgia',serif;font-size:22px;font-weight:400;color:#1A1714;text-align:right;">{{TotalPrice}}</td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <!-- Divider -->
+      <tr><td style="padding:28px 48px 0;"><div style="height:1px;background:#DDD5C8;"></div></td></tr>
+
+      <!-- Shipping -->
+      <tr>
+        <td style="padding:24px 48px 0;">
+          <p style="margin:0 0 16px;font-size:10px;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:#8A7968;font-family:Arial,sans-serif;">Shipping Details</p>
+          <table width="100%" cellpadding="0" cellspacing="0">
+            <tr>
+              <td style="padding:6px 0;font-size:13.5px;color:#8A7968;font-family:Arial,sans-serif;width:100px;">Name</td>
+              <td style="padding:6px 0;font-size:13.5px;color:#1A1714;font-family:Arial,sans-serif;">{{ReceiverName}}</td>
+            </tr>
+            <tr>
+              <td style="padding:6px 0;font-size:13.5px;color:#8A7968;font-family:Arial,sans-serif;border-top:1px solid #EDE5D8;">Address</td>
+              <td style="padding:6px 0;font-size:13.5px;color:#1A1714;font-family:Arial,sans-serif;border-top:1px solid #EDE5D8;">{{Address}}</td>
+            </tr>
+            <tr>
+              <td style="padding:6px 0;font-size:13.5px;color:#8A7968;font-family:Arial,sans-serif;border-top:1px solid #EDE5D8;">Phone</td>
+              <td style="padding:6px 0;font-size:13.5px;color:#1A1714;font-family:Arial,sans-serif;border-top:1px solid #EDE5D8;">{{Phone}}</td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <!-- Payment -->
+      <tr>
+        <td style="padding:20px 48px 0;">
+          <table width="100%" cellpadding="0" cellspacing="0" style="background:#EDE5D8;padding:0;">
+            <tr>
+              <td style="padding:12px 16px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#8A7968;font-family:Arial,sans-serif;">Payment Method</td>
+              <td style="padding:12px 16px;font-size:13.5px;color:#1A1714;font-weight:600;text-align:right;font-family:Arial,sans-serif;">{{PaymentMethod}}</td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <!-- Status message -->
+      <tr>
+        <td style="padding:20px 48px 0;">
+          <table width="100%" cellpadding="0" cellspacing="0">
+            <tr>
+              <td style="padding:14px 16px;background:#F5F0E8;border-left:3px solid #B8865A;font-size:13.5px;color:#1A1714;line-height:1.65;font-family:Arial,sans-serif;">
+                {{StatusMessage}}
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <!-- Divider -->
+      <tr><td style="padding:28px 48px 0;"><div style="height:1px;background:#DDD5C8;"></div></td></tr>
+
+      <!-- Body copy -->
+      <tr>
+        <td style="padding:24px 48px;">
+          <p style="margin:0 0 12px;font-size:14px;color:#1A1714;line-height:1.75;font-family:Arial,sans-serif;">You can track or manage your order anytime from your account.</p>
+          <p style="margin:0;font-size:14px;color:#1A1714;line-height:1.75;font-family:Arial,sans-serif;">If you need any help, just reply to this email.</p>
+        </td>
+      </tr>
+
+      <!-- CTA -->
+      <tr>
+        <td style="padding:0 48px 36px;text-align:center;">
+          <a href="#" style="display:inline-block;padding:13px 36px;background:#1A1714;color:#FDFCF9;font-size:10.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;font-family:Arial,sans-serif;">View My Order</a>
+        </td>
+      </tr>
+
+      <!-- Accent line -->
+      <tr><td style="height:2px;background:#B8865A;"></td></tr>
+
+      <!-- Footer -->
+      <tr>
+        <td style="background:#1A1714;padding:28px 48px;text-align:center;">
+          <p style="margin:0 0 6px;font-family:'Georgia',serif;font-size:16px;font-weight:400;letter-spacing:.12em;text-transform:uppercase;color:#FDFCF9;">{{BrandName}}</p>
+          <p style="margin:0 0 14px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#B8865A;font-family:Arial,sans-serif;">Design Your Own Fashion Story</p>
+          <p style="margin:0;font-size:11.5px;color:#8A7968;line-height:1.6;font-family:Arial,sans-serif;">Best regards, the PICTURA Team<br>
+          <a href="mailto:support@picturaegypt.com" style="color:#B8865A;text-decoration:none;">support@picturaegypt.com</a></p>
+        </td>
+      </tr>
+
+    </table>
+  </td></tr>
+</table>
+
+</body>
+</html>
